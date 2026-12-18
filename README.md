@@ -1,7 +1,7 @@
 ![header](https://capsule-render.vercel.app/api?type=rounded&color=timeGradient&text=Welcome%20to%20Wonseok's%20GitHub%20👋&animation=twinkling&fontSize=40&fontAlignY=50&fontAlign=50&height=180)
 [![Solved.ac Profile](http://mazassumnida.wtf/api/v2/generate_badge?boj=cws070993)](https://solved.ac/cws070993/) 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=sky7214sky72&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
-[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=sky7214sky72)](https://github.com/anuraghazra/github-readme-stats)
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=wonseokchoi0709&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
+[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=wonseokchoi0709)](https://github.com/anuraghazra/github-readme-stats)
 <br />
 ![Badge](https://hitscounter.dev/api/hit?url=https%3A%2F%2Fgithub.com%2Fwonseokchoi0709&label=&icon=github&color=%23198754&message=&style=flat&tz=asia/seoul)
 ## 🔨 Once I've used 🔨
